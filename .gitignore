@@ -1,0 +1,31 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.p12
+*.jks
+
+# Java build output and logs
+**/target/
+**/build/
+*.class
+*.log
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Local modernization work products
+.github/modernize/
+backend/.github/modernize/
+
+# Local database files and dumps
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
